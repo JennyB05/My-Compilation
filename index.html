@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birungi Jennifer — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Progress line that fills as you scroll -->
+  <div class="scroll-track">
+    <div class="scroll-fill" id="scrollFill"></div>
+    <div class="scroll-pulse" id="scrollPulse"></div>
+  </div>
+
+  <nav>
+    <span class="logo">BJ</span>
+    <ul>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Computer Science · Makerere University</p>
+      <h1>Birungi Jennifer</h1>
+      <p class="hero-tagline">
+        I build systems that sense, process, and predict —
+        from embedded sensors to cloud pipelines to machine learning models.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">See my work</a>
+        <a href="#contact" class="btn-ghost">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-head">
+      <p class="eyebrow">About</p>
+      <h2>Grounded in systems, curious about scale</h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-text">
+        I'm a second-year Computer Science student at Makerere University, currently
+        interning in an IT department where I work across security, networking, and 
+        software development. My academic and project work moves between three layers 
+        of a system: the hardware that senses the world,
+        the cloud infrastructure that processes it, and the machine learning models
+        that make sense of it. I'm especially drawn to problems where these layers meet —
+        like federated learning for healthcare IoT, or sensor-driven systems that feed
+        real-time data into mobile applications.
+      </p>
+      <div class="about-stat-block">
+        <div class="stat">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Layers I work across<br>hardware · cloud · ML</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">2nd</span>
+          <span class="stat-label">Year, Computer Science<br>Makerere University</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-head">
+      <p class="eyebrow">Skills</p>
+      <h2>Tools I build with</h2>
+    </div>
+    <div class="skills-columns">
+      <div class="skill-col">
+        <h3>Languages</h3>
+        <ul class="skill-list">
+          <li>Python</li>
+          <li>C / C++</li>
+          <li>JavaScript</li>
+          <li>HTML / CSS</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3>Systems</h3>
+        <ul class="skill-list">
+          <li>Embedded Systems</li>
+          <li>Networking</li>
+          <li>Cloud (AWS, Firebase)</li>
+          <li>Git / GitHub</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3>Applied</h3>
+        <ul class="skill-list">
+          <li>Machine Learning</li>
+          <li>Databases</li>
+          <li>Security Fundamentals</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-head">
+      <p class="eyebrow">Projects</p>
+      <h2>Selected work</h2>
+    </div>
+
+    <div class="projects-list">
+
+      <article class="project-row">
+        <div class="project-meta">
+          <span class="project-tag">Solo · Cloud</span>
+        </div>
+        <div class="project-body">
+          <h3>Cloud Hospital Management System</h3>
+          <p>
+            A full-stack hospital management system built on AWS, with a React/Vite
+            frontend and a Node.js/Express backend backed by RDS Aurora. Containerized
+            with Docker and deployed through a GitHub Actions CI/CD pipeline.
+          </p>
+          <div class="project-tech">
+            <span>React</span><span>Node.js</span><span>AWS RDS Aurora</span><span>Docker</span><span>CI/CD</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-row">
+        <div class="project-meta">
+          <span class="project-tag">Team of 4 · ML</span>
+        </div>
+        <div class="project-body">
+          <h3>Electricity Demand Forecasting</h3>
+          <p>
+            A forecasting study using real consumption data from Makerere University,
+            comparing XGBoost and LSTM models to predict electricity demand. I led
+            data collection and preprocessing, while teammates handled model building
+            and evaluation. Delivered as a full multi-chapter report with embedded
+            charts and model evaluation.
+          </p>
+          <div class="project-tech">
+            <span>Python</span><span>XGBoost</span><span>LSTM</span><span>Data Analysis</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-row">
+        <div class="project-meta">
+          <span class="project-tag">Team of 5 · Hardware</span>
+        </div>
+        <div class="project-body">
+          <h3>ParQ Pilot — Smart Parking System</h3>
+          <p>
+            A smart parking system that detects free and occupied parking spaces and
+            surfaces them through a mobile app, aimed at reducing urban traffic
+            congestion. I worked on the hardware layer — microcontroller and sensor
+            setup for real-time occupancy detection — while teammates built the mobile
+            application.
+          </p>
+          <div class="project-tech">
+            <span>Arduino</span><span>Sensors</span><span>Embedded C</span><span>Team Collaboration</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-inner">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's work together</h2>
+      <p class="contact-text">
+        Open to internship opportunities, research collaborations, and interesting
+        technical problems.
+      </p>
+      <div class="contact-actions">
+        <a href="mailto:jenniferbirungi05@gmail.com" class="btn-primary">jenniferbirungi05@gmail.com</a>
+      </div>
+      <div class="contact-links">
+        <a href="https://github.com/JennyB05" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" class="resume-placeholder" title="Resume coming soon">Resume — coming soon</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Birungi Jennifer. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
